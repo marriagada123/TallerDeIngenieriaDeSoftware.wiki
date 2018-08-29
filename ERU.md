@@ -57,25 +57,25 @@ domicilio e instalar la cortina finalizando con la transacción.
 
 Pudimos notar 4 grandes falencias en la empresa, las cuales analizaremos y daremos una
 propuesta de solución. Las falencias son las siguientes:
-●
- Falta de calendario de desarrollo: La empresa no cuenta con una buena
+
+●Falta de calendario de desarrollo: La empresa no cuenta con una buena
 organización; si en tiempo y plan de trabajo se trata, no hay un tiempo claro de
 término de trabajo ni nada que lleve los registros, solo las facturas en caso de
 Chantilly y los acuerdo de palabra en caso de ser independiente
-●
- Falta de inventario: No se tiene conocimiento de lo que hay y lo que no hay.
+
+●Falta de inventario: No se tiene conocimiento de lo que hay y lo que no hay.
 Tampoco existe lo que manda Chantilly. Surge el problema de no saber si los
 materiales necesarios están o no están a disposición. Solo se tiene un registro de
 detalle en las facturas que se envían desde la empresa externa.
-●
- Falta de registros de clientes: Existe una agenda física que lleva los datos de las
+
+●Falta de registros de clientes: Existe una agenda física que lleva los datos de las
 personas a las que se le han confeccionado cortinas, pero es muy propensa a
 errores o la pérdida de datos. Se requiere una base de datos con las
 especificaciones de cada uno para así tener una mejor base en caso de cualquier
 inconveniente, también es conveniente tener este registro ya que así podemos tener
 una buena noción o idea de lo que se ha vendido últimamente.
-●
- Falta de registro de finanzas: No hay un seguimiento a las utilidades de la empresa.
+
+●Falta de registro de finanzas: No hay un seguimiento a las utilidades de la empresa.
 La persona a cargo no sabe cuanto aproximadamente se ha generado en los últimos
 meses, ni tampoco cuáles han sido los principales gastos.
 
